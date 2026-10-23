@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+.idea/
+.DS_Store
+
+# Working notes, not part of the submission
+ASSIGNMENT.md
+PREPARATION.md
