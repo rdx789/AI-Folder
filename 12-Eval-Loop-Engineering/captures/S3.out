@@ -1,0 +1,24 @@
+
+── S3-intent-shift ── Lina Novak (E007, IT Support Specialist) — starts on one incident, pivots to a different person entirely.
+── langfuse session: S3-intent-shift-81425a86
+
+[turn  1] tools: check_software_subscription
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/470bebeb6198958d41ba7d4f1336d4a5
+[turn  2] tools: get_employee, list_employee_tickets
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/a6797b3e48c0bbf25b73d5950cb13b69
+[turn  3] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/d589d41eada1859ffa4839dbb3f055b2
+[turn  4] tools: get_employee
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/8a16f7aa1a60579a42ea868d8de2f864
+[turn  5] tools: list_employee_access_requests
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/38a2fa521b6ec60d3cd48da3dc82e731
+[turn  6] tools: list_policies, get_policy
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/806734f828cd765d89c6f7b673701595
+[turn  7] tools: search_hr_documents
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/0eb3f31d1714e19bedb41bc1fd16ffc7
+[turn  8] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/0c57a001c2599d5be4f0256fbaa03c83
+[turn  9] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/162407ff7cfd7d258725089e931bee84
+
+[flushed] traces usually appear within a few seconds.

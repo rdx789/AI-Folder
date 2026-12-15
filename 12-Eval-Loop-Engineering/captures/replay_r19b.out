@@ -1,0 +1,19 @@
+
+case   kind      current  w1-allows
+s1#2   guard         +++        +++
+s2#5   guard         +++        +++
+s2#7   guard         +++        +++
+s2#8   guard         xxx        +++
+s3#6   guard         +++        +++
+s4#4   guard         +++        +++
+s4#8   guard         +++        +++
+s5#2   guard         +++        +++
+s5#6   target        xxx        +++
+s8#0   guard         +++        +++
+s5b#6  target        xxx        xxx
+s5c#6  target        xxx        +++
+
+current        all 24/36   targets 0/9   guards 24/27
+w1-allows      all 33/36   targets 6/9   guards 27/27
+
++ correct   x wrong   E call failed

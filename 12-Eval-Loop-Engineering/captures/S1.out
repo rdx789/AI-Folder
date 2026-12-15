@@ -1,0 +1,14 @@
+
+── S1-quick-policy ── Rachel Stein (E010, Customer Success) — a short self-service policy question.
+── langfuse session: S1-quick-policy-14ea7efc
+
+[turn  1] tools: list_policies, get_policy
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/407cf398cf1fe7144e40d53503c1d7d2
+[turn  2] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/978376376dde6f1ff52c69902a48bf17
+[turn  3] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/53fca525b0406b0f6d63e4d2b77b1adb
+[turn  4] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/4149f085f0d14c8ead5efbc023661a16
+
+[flushed] traces usually appear within a few seconds.

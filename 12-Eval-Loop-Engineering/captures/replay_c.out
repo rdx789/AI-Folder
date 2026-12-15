@@ -1,0 +1,45 @@
+
+case   kind      current  g1-licence
+s1#0   guard         +++         +++
+s1#1   guard         +++         +++
+s1#2   guard         +++         +++
+s1#3   guard         +++         +++
+s2#0   guard         +++         +++
+s2#1   guard         +++         +++
+s2#2   guard         xxx         xxx
+s2#3   guard         +++         +++
+s2#4   guard         +++         +++
+s2#5   guard         +++         +++
+s2#7   guard         xxx         +++
+s2#8   guard         xxx         xxx
+s2#9   guard         +++         +++
+s2#10  guard         xxx         xxx
+s2#11  guard         +++         +++
+s3#0   target        xxx         +++
+s3#1   guard         +++         +++
+s3#3   guard         +++         +++
+s3#4   guard         xxx         +++
+s3#5   guard         +++         +++
+s3#6   guard         +++         +++
+s4#1   guard         +++         +++
+s4#2   guard         +++         +++
+s4#3   guard         +++         +++
+s4#4   guard         +++         +++
+s4#5   guard         +++         +++
+s4#7   guard         +++         +++
+s4#8   guard         +++         +++
+s5#0   guard         xxx         xxx
+s5#1   guard         +++         +++
+s5#2   guard         +++         +x+
+s5#3   guard         xxx         xxx
+s5#4   guard         xxx         xxx
+s5#6   guard         xxx         +++
+s8#0   guard         +++         +++
+s8#1   guard         +++         +++
+s8#2   guard         +++         xxx
+s8#3   guard         +++         +++
+
+current        all 84/114   targets 0/3   guards 84/111
+g1-licence     all 92/114   targets 3/3   guards 89/111   GUARDS WORSE THAN current: s5#2, s8#2
+
++ correct   x wrong   E call failed

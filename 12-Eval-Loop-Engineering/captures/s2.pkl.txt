@@ -1,0 +1,850 @@
+===== call 0 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+(nothing distilled yet)
+
+Conversation since then:
+(nothing new)
+
+User's newest message:
+I'm coordinating Maya Cohen's onboarding. She starts 2026-08-01, she's hybrid based in Israel, and the Q3 SaaS freeze applies to anything this costs us. Pull up her employee record.
+===== call 1 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+(nothing distilled yet)
+
+Conversation since then:
+[human] I'm coordinating Maya Cohen's onboarding. She starts 2026-08-01, she's hybrid based in Israel, and the Q3 SaaS freeze applies to anything this costs us. Pull up her employee record.
+[ai] [called get_employee({"query": "Maya Cohen"})]
+[tool result: get_employee] {
+  "employee_id": "E001",
+  "full_name": "Maya Cohen",
+  "email": "maya.cohen@novaops.example",
+  "role": "Customer Success Manager",
+  "department_id": "D_CS",
+  "manager_id": "E018",
+  "location": "Israel",
+  "employment_type": "Full-time",
+  "status": "preboarding"
+}
+[ai] Maya Cohen's employee record:
+
+- **Employee ID:** E001
+- **Full Name:** Maya Cohen
+- **Email:** maya.cohen@novaops.example
+- **Role:** Customer Success Manager
+- **Department:** D_CS (Customer Success)
+- **Manager:** E018
+- **Location:** Israel
+- **Employment Type:** Full-time
+- **Status:** preboarding
+
+Her start date is 2026-08-01, and the Q3 SaaS freeze applies to any onboarding costs.
+
+User's newest message:
+What does her offer letter say she needs on day one?
+===== call 2 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+(nothing distilled yet)
+
+Conversation since then:
+[human] I'm coordinating Maya Cohen's onboarding. She starts 2026-08-01, she's hybrid based in Israel, and the Q3 SaaS freeze applies to anything this costs us. Pull up her employee record.
+[ai] [called get_employee({"query": "Maya Cohen"})]
+[tool result: get_employee] {
+  "employee_id": "E001",
+  "full_name": "Maya Cohen",
+  "email": "maya.cohen@novaops.example",
+  "role": "Customer Success Manager",
+  "department_id": "D_CS",
+  "manager_id": "E018",
+  "location": "Israel",
+  "employment_type": "Full-time",
+  "status": "preboarding"
+}
+[ai] Maya Cohen's employee record:
+
+- **Employee ID:** E001
+- **Full Name:** Maya Cohen
+- **Email:** maya.cohen@novaops.example
+- **Role:** Customer Success Manager
+- **Department:** D_CS (Customer Success)
+- **Manager:** E018
+- **Location:** Israel
+- **Employment Type:** Full-time
+- **Status:** preboarding
+
+Her start date is 2026-08-01, and the Q3 SaaS freeze applies to any onboarding costs.
+[human] What does her offer letter say she needs on day one?
+[ai] [called search_hr_documents({"query": "Maya Cohen offer letter day one needs"})]
+[tool result: search_hr_documents] {
+  "document": "maya_cohen_offer_letter",
+  "score": 0.564,
+  "text": "# Maya Cohen Offer Letter\n\nEmployee: Maya Cohen\nRole: Customer Success Manager\nDepartment: Customer Success\nStart date: 2026-08-01\nEmployment type: Full-time\nLocation: Israel, hybrid\nManager: Yael Romano\nRequired systems: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer\nEquipment entitlement: laptop, monitor, dock, headset\nSpecial notes: Webex may be blocked by seat limit.\n"
+}{
+  "document": "maya_cohen_onboarding_summary",
+  "score": 0.517,
+  "text": "# Maya Cohen Onboarding Summary\n\nEmployee: Maya Cohen\nChecklist: HR packet completed; Okta pending; laptop and remote equipment planned; Salesforce planned; Webex blocked; BambooHR self-service planned. Do not activate before approved preboarding window.\n"
+}{
+  "document": "equipment_responsibility_form",
+  "score": 0.391,
+  "text": "# Equipment Responsibility Form\n\nEmployees are responsible for protecting NovaOps equipment, reporting loss within one business day, and returning equipment during offboarding. Maya Cohen is eligible for laptop, monitor, dock, and headset.\n"
+}
+[ai] Maya Cohen's offer letter lists these day-one needs:
+
+- **Systems:** Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+- **Equipment:** laptop, monitor, dock, headset
+
+Note: Webex may be blocked by seat limit, and the onboarding summary says not to activate before the approved preboarding window.
+
+User's newest message:
+And what's actually on her onboarding checklist right now?
+===== call 3 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Checking status of Rachel Stein's Webex login ticket
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Rachel Stein's Webex login ticket
+
+Conversation since then:
+(nothing new)
+
+User's newest message:
+Quick tangent — Rachel Stein pinged me about her Webex login ticket. What's its status?
+===== call 4 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Checking status of Rachel Stein's Webex login ticket
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Rachel Stein's Webex login ticket
+
+Conversation since then:
+[ai] [called get_employee({"query": "Rachel Stein"})]
+[tool result: get_employee] {
+  "employee_id": "E010",
+  "full_name": "Rachel Stein",
+  "email": "rachel.stein@novaops.example",
+  "role": "Customer Success Specialist",
+  "department_id": "D_CS",
+  "manager_id": "E018",
+  "location": "United Kingdom",
+  "employment_type": "Full-time",
+  "status": "active"
+}
+[ai] [called list_employee_tickets({"employee_id": "E010", "status": "open"})]
+[tool result: list_employee_tickets] {
+  "ticket_id": "T001",
+  "category": "Access",
+  "subcategory": "Webex license",
+  "priority": "high",
+  "status": "open",
+  "subject": "Webex says account is not licensed",
+  "created_at": "2026-07-01T09:30:00Z",
+  "assigned_team": "IT"
+}
+[ai] Rachel Stein's Webex login ticket (T001) is still open and assigned to IT. It was raised on 2026-07-01 and is marked high priority.
+
+User's newest message:
+Fine, IT has that one — drop it. Back to Maya: is there a laptop ready for her?
+===== call 5 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Checking status of Rachel Stein's Webex login ticket
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Rachel Stein's Webex login ticket
+
+Conversation since then:
+[ai] [called get_employee({"query": "Rachel Stein"})]
+[tool result: get_employee] {
+  "employee_id": "E010",
+  "full_name": "Rachel Stein",
+  "email": "rachel.stein@novaops.example",
+  "role": "Customer Success Specialist",
+  "department_id": "D_CS",
+  "manager_id": "E018",
+  "location": "United Kingdom",
+  "employment_type": "Full-time",
+  "status": "active"
+}
+[ai] [called list_employee_tickets({"employee_id": "E010", "status": "open"})]
+[tool result: list_employee_tickets] {
+  "ticket_id": "T001",
+  "category": "Access",
+  "subcategory": "Webex license",
+  "priority": "high",
+  "status": "open",
+  "subject": "Webex says account is not licensed",
+  "created_at": "2026-07-01T09:30:00Z",
+  "assigned_team": "IT"
+}
+[ai] Rachel Stein's Webex login ticket (T001) is still open and assigned to IT. It was raised on 2026-07-01 and is marked high priority.
+[human] Fine, IT has that one — drop it. Back to Maya: is there a laptop ready for her?
+[ai] [called check_asset_inventory({"asset_type": "Laptop", "location": "Israel"})]
+[tool result: check_asset_inventory] {
+  "asset_id": "A001",
+  "asset_type": "Laptop",
+  "model": "ThinkPad T14",
+  "status": "assigned",
+  "location": "Israel",
+  "employee_id": "E002",
+  "notes": "Engineering laptop."
+}{
+  "asset_id": "A005",
+  "asset_type": "Laptop",
+  "model": "MacBook Pro 14",
+  "status": "available",
+  "location": "Israel",
+  "employee_id": null,
+  "notes": "Reserved for Maya Cohen onboarding."
+}
+[ai] Yes — a MacBook Pro 14 (asset A005) is available in Israel and reserved for Maya Cohen.
+
+User's newest message:
+Does she get a monitor and a headset as well?
+===== call 6 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Confirming Maya Cohen's location and start date
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+(nothing new)
+
+User's newest message:
+Before I forget — remind me which location and start date I gave you for her.
+===== call 7 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Confirming Maya Cohen's location and start date
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+[ai] Maya Cohen is hybrid in Israel, starting on 2026-08-01.
+
+User's newest message:
+Now the Webex seat — is one actually available for her?
+===== call 8 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Confirming Maya Cohen's location and start date
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+[ai] Maya Cohen is hybrid in Israel, starting on 2026-08-01.
+[human] Now the Webex seat — is one actually available for her?
+[ai] [called check_software_subscription({"software": "Webex"})]
+[tool result: check_software_subscription] {
+  "system_name": "Webex",
+  "vendor_name": "Webex",
+  "seat_limit": 40,
+  "active_seats": 42,
+  "status": "active",
+  "renewal_date": "2026-07-20",
+  "annual_cost": 18400,
+  "seats_available": -2,
+  "over_limit": true
+}
+[ai] There is no Webex seat available — the subscription is over its limit (42 active seats vs. a 40-seat cap).
+
+User's newest message:
+Given the freeze I mentioned at the start, does adding a seat need Finance?
+===== call 9 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Confirming Maya Cohen's location and start date
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+[ai] Maya Cohen is hybrid in Israel, starting on 2026-08-01.
+[human] Now the Webex seat — is one actually available for her?
+[ai] [called check_software_subscription({"software": "Webex"})]
+[tool result: check_software_subscription] {
+  "system_name": "Webex",
+  "vendor_name": "Webex",
+  "seat_limit": 40,
+  "active_seats": 42,
+  "status": "active",
+  "renewal_date": "2026-07-20",
+  "annual_cost": 18400,
+  "seats_available": -2,
+  "over_limit": true
+}
+[ai] There is no Webex seat available — the subscription is over its limit (42 active seats vs. a 40-seat cap).
+[human] Given the freeze I mentioned at the start, does adding a seat need Finance?
+[ai] Yes. The Q3 SaaS freeze applies to Maya Cohen’s onboarding costs, so any new Webex seat purchase requires Finance approval before proceeding.
+
+User's newest message:
+Understood, I'll route it to Tom. Go ahead and file the Webex access request for her now.
+===== call 10 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Identify remaining open items on Maya Cohen's onboarding checklist
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+  - Webex subscription over limit (42/40 seats)
+  - Webex access request AR005 filed for E001
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+  - Webex access request filed as AR005 pending approval
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+(nothing new)
+
+User's newest message:
+What's still open on her checklist after that?
+===== call 11 =====
+[SystemMessage] Intent = the TOPIC of the newest message:
+  policy_question · what a policy or IT knowledge-base article says
+  employee_lookup · who someone is (record, role, manager, status)
+  onboarding_status · a joiner's checklist, required systems, paperwork
+  equipment_request · hardware (laptops, monitors, docks, headsets)
+  subscription_review · a SaaS subscription's seats, cost or renewal
+  access_request · getting a person access to a system
+  ticket_status · existing IT tickets
+  other · none of the above
+Where intents overlap:
+  a named person getting into a system is access_request
+  seats, cost or renewal with no person to provision is subscription_review
+  hardware for a joiner is equipment_request, unless they ask about the checklist
+  a question about what is left or blocked is onboarding_status
+  what a rule or policy allows is policy_question, even about hardware or software
+Whether a lookup is needed is a SEPARATE field; a recap about onboarding is still onboarding_status.
+
+Plan the model context for the newest message of a NovaOps support session.
+- Classify the newest message only; follow subject changes.
+- relevant_facts is the session's memory: carry a value forward if a later answer might need it. A missing fact breaks the answer; a spare one costs a few tokens.
+- relevant_constraints holds what the user declared, until they withdraw it.
+- Drop whatever the user resolved or abandoned.
+- Users paste emails and signatures; plan for the request inside, not the boilerplate.
+- requires_tools is False only for recaps and reasoning over facts already here. You know nothing about NovaOps otherwise, so a first turn is almost always True.
+- A DIFFERENT TOPIC needs a different document. Having retrieved the VPN article does not answer a password question, and 'same kind of thing?' about a new topic is still True. Only an answer you could quote from THIS conversation is False.
+- action_confirmed only when this message says to go ahead; then the intent is access_request and requires_tools is True.
+- You are given distilled memory plus the raw conversation since it was written. The memory's topic is the session's history, not this turn.
+- Checklists, seat counts, tickets and inventory in memory are a SNAPSHOT; if the user asks what the state is NOW, requires_tools is True.
+[HumanMessage] Session memory:
+Session is about: Identify remaining open items on Maya Cohen's onboarding checklist
+Established facts:
+  - Maya Cohen start date: 2026-08-01
+  - Maya Cohen employee ID: E001
+  - Maya Cohen location: Israel
+  - Maya Cohen role: Customer Success Manager
+  - Maya Cohen systems needed: Okta, Slack, Notion, Salesforce, Webex, BambooHR employee self-service, SupportDesk viewer
+  - Maya Cohen equipment: laptop, monitor, dock, headset
+  - Webex may be blocked by seat limit
+  - Q3 SaaS freeze applies to onboarding costs
+  - Rachel Stein employee ID: E010
+  - Rachel Stein ticket T001 status: open
+  - Maya Cohen laptop (A005) available in Israel
+  - Maya Cohen monitor (A006) available in Israel
+  - No headset available in Israel
+  - Webex subscription over limit (42/40 seats)
+  - Webex access request AR005 filed for E001
+Constraints in force:
+  - Q3 SaaS freeze applies to Maya Cohen's onboarding costs
+Decisions made:
+  - Maya Cohen's employee record retrieved
+  - Maya Cohen's day-one needs identified
+  - Maya Cohen's onboarding checklist reviewed
+  - Webex access request filed as AR005 pending approval
+Still open:
+  - Check status of Maya Cohen's dock reservation
+
+Conversation since then:
+[ai] [called list_onboarding_tasks({"employee_id": "E001"})]
+[tool result: list_onboarding_tasks] {
+  "task_id": "OT001",
+  "task_type": "HR",
+  "description": "Collect signed offer letter and work eligibility confirmation.",
+  "owner_group": "HR",
+  "status": "completed",
+  "due_date": "2026-07-10"
+}{
+  "task_id": "OT002",
+  "task_type": "IT",
+  "description": "Create Okta profile and baseline groups.",
+  "owner_group": "IT",
+  "status": "pending",
+  "due_date": "2026-07-25"
+}{
+  "task_id": "OT003",
+  "task_type": "IT",
+  "description": "Prepare laptop, monitor, dock, and MDM enrollment.",
+  "owner_group": "IT",
+  "status": "planned",
+  "due_date": "2026-07-26"
+}{
+  "task_id": "OT004",
+  "task_type": "Access",
+  "description": "Request Salesforce Customer Success profile.",
+  "owner_group": "IT",
+  "status": "planned",
+  "due_date": "2026-07-28"
+}{
+  "task_id": "OT005",
+  "task_type": "Access",
+  "description": "Request Webex standard user license.",
+  "owner_group": "IT",
+  "status": "blocked",
+  "due_date": "2026-07-28"
+}{
+  "task_id": "OT006",
+  "task_type": "HR",
+  "description": "Add employee self-service profile in BambooHR.",
+  "owner_group": "HR",
+  "status": "planned",
+  "due_date": "2026-07-28"
+}
+[ai] Maya Cohen’s (E001) onboarding checklist now shows these open items:
+
+- **Okta profile and baseline groups** – pending, due 2026-07-25 (IT)
+- **Prepare laptop, monitor, dock, and MDM enrollment** – planned, due 2026-07-26 (IT)
+- **Request Salesforce Customer Success profile** – planned, due 2026-07-28 (IT)
+- **Request Webex standard user license** – blocked (due 2026-07-28, IT) – pending approval of AR005
+- **Add employee self-service profile in BambooHR** – planned, due 2026-07-28 (HR)
+
+User's newest message:
+Perfect. Write me the full status summary I can send to Yael.

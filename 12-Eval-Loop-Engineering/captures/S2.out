@@ -1,0 +1,30 @@
+
+── S2-onboarding-maya ── Sara Ben-David (E004, People Operations Lead) — coordinating Maya Cohen's 2026-08-01 start.
+── langfuse session: S2-onboarding-maya-8c31825a
+
+[turn  1] tools: get_employee
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/61cffad29381a3b14ea8922853158c11
+[turn  2] tools: search_hr_documents
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/8987b867f1ddaf27de7d06727e8a2349
+[turn  3] tools: list_onboarding_tasks
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/78c8b8a29df1463fbe74eb348846e094
+[turn  4] tools: get_employee, list_employee_tickets
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/18cf927961b184c8a54a301e87508f02
+[turn  5] tools: check_asset_inventory
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/e075b873957878b68185b063332b7771
+[turn  6] tools: check_asset_inventory, check_asset_inventory
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/e5d93ac0d375e3b80b28546f6d7fa8ca
+[turn  7] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/2f964a0459108720280292588c4edaab
+[turn  8] tools: check_software_subscription
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/6843e53c24bce2f5c6f50b45dee7c2f7
+[turn  9] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/3b777512c457e5aa36703fa5baddc280
+[turn 10] tools: create_access_request
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/44bbd3387515d177135ebf74d722772b
+[turn 11] tools: list_onboarding_tasks
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/35ba79bbe1847c4d155eba48c6974bc4
+[turn 12] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/3fd1439f871ec1c396b0a05d5dd6185f
+
+[flushed] traces usually appear within a few seconds.

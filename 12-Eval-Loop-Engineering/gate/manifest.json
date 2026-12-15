@@ -1,0 +1,38 @@
+{
+  "_comment": "Copy to manifest.json. No credentials here - those stay in .env. This file is the MEASUREMENT wiring; loop-prompt/loop-config.yaml holds the experiment's dials.",
+  "_sessions": "Each conversation the build is scored on, with its turn count. Lengths differ, so one global expected_traces would mark the short sessions INVALID and let the long ones through half-read. The set itself is chosen in loop-config.yaml; this declares what 'complete' means for each.",
+  "sessions": {
+    "S1": 4,
+    "S2": 12,
+    "S3": 9,
+    "S4": 9,
+    "S5": 8,
+    "S8": 4
+  },
+  "_score_names": "ONLY the checks that apply to every turn - the five the headline mean is computed from. `complete` demands every one of these on every trace, so a score listed here that any turn legitimately skips makes the run INVALID forever.",
+  "_why_not_fact_recall": "It looks universal and is not. checks.py skips every deterministic check, fact_recall included, on a `kind: trivial` turn - graded on damage only, because nothing else about it was ever specified. S3 turn 3 is trivial, so S3 could never be complete and INVALID is contagious across the roll-up: one trivial turn would have halted the whole run at the baseline. Measured, not theorised. fact_recall is still scored, still held to the conditional 90% target, still reported - just not pooled and not demanded per-trace.",
+  "score_names": [
+    "completeness",
+    "correctness",
+    "faithfulness",
+    "turn_pass",
+    "turn_score"
+  ],
+  "_two_commands": "A gate you can only READ is not a gate. generate_command replays a conversation through the CURRENT agent and exports the traces; eval_command scores the traces that produced. Running only the second scores whatever was already there - which is the previous build, and it will look like your change did nothing.",
+  "generate_command": [
+    "python",
+    "../agent/run.py",
+    "--session",
+    "$SESSION",
+    "--turns",
+    "$TURNS"
+  ],
+  "eval_command": [
+    "python",
+    "evals/score_v2.py",
+    "--session",
+    "$RUN_ID"
+  ],
+  "_placeholders": "$SESSION is the short id (S2), $TURNS its turn count, $RUN_ID the tagged id the loop invents for this build+session. Substituted by the loop before the command runs - there is no shell to expand them.",
+  "project_root": "."
+}

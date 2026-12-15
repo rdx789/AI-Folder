@@ -1,0 +1,31 @@
+[paired] r11k-1 (old)
+[server] fresh MCP server for r11k-1
+[baseline] build r11k-1 — evidence READY, quality 0.8423, 270,595 tokens, p95 6267 ms
+  all scores: call_efficiency=1.00/26t, completeness=0.87/46t, correctness=0.84/46t, fact_recall=0.91/44t, faithfulness=0.86/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.92/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.96/26t, tool_selection=0.73/30t, tool_sequence=0.50/2t, turn_pass=0.72/46t, turn_score=0.92/46t
+  all scores: call_efficiency=1.00/26t, completeness=0.87/46t, correctness=0.84/46t, fact_recall=0.91/44t, faithfulness=0.86/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.92/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.96/26t, tool_selection=0.73/30t, tool_sequence=0.50/2t, turn_pass=0.72/46t, turn_score=0.92/46t
+[paired] r18k-1 (new)
+[server] fresh MCP server for r18k-1
+[baseline] build r18k-1 — evidence READY, quality 0.8537, 261,052 tokens, p95 5740 ms
+  all scores: call_efficiency=1.00/27t, completeness=0.89/47t, correctness=0.88/46t, fact_recall=0.84/44t, faithfulness=0.84/47t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=1.00/27t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.74/46t, turn_score=0.91/46t
+  all scores: call_efficiency=1.00/27t, completeness=0.89/47t, correctness=0.88/46t, fact_recall=0.84/44t, faithfulness=0.84/47t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=1.00/27t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.74/46t, turn_score=0.91/46t
+[paired] r11k-2 (old)
+[server] fresh MCP server for r11k-2
+[baseline] build r11k-2 — evidence READY, quality 0.8517, 257,947 tokens, p95 6633 ms
+  all scores: call_efficiency=1.00/25t, completeness=0.85/46t, correctness=0.92/46t, fact_recall=0.85/44t, faithfulness=0.87/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.84/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.97/25t, tool_selection=0.77/30t, tool_sequence=1.00/1t, turn_pass=0.72/46t, turn_score=0.89/46t
+  all scores: call_efficiency=1.00/25t, completeness=0.85/46t, correctness=0.92/46t, fact_recall=0.85/44t, faithfulness=0.87/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.84/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.97/25t, tool_selection=0.77/30t, tool_sequence=1.00/1t, turn_pass=0.72/46t, turn_score=0.89/46t
+[paired] r18k-2 (new)
+[server] fresh MCP server for r18k-2
+[baseline] build r18k-2 — evidence READY, quality 0.8769, 260,695 tokens, p95 6064 ms
+  all scores: call_efficiency=1.00/27t, completeness=0.91/46t, correctness=0.88/46t, fact_recall=0.86/44t, faithfulness=0.91/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=1.00/27t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.76/46t, turn_score=0.92/46t
+  all scores: call_efficiency=1.00/27t, completeness=0.91/46t, correctness=0.88/46t, fact_recall=0.86/44t, faithfulness=0.91/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=1.00/27t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.76/46t, turn_score=0.92/46t
+[paired] r11k-3 (old)
+[server] fresh MCP server for r11k-3
+[baseline] build r11k-3 — evidence READY, quality 0.8542, 252,269 tokens, p95 6304 ms
+  all scores: call_efficiency=1.00/24t, completeness=0.89/46t, correctness=0.89/46t, fact_recall=0.90/44t, faithfulness=0.85/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.97/24t, tool_selection=0.70/30t, turn_pass=0.74/46t, turn_score=0.90/46t
+  all scores: call_efficiency=1.00/24t, completeness=0.89/46t, correctness=0.89/46t, fact_recall=0.90/44t, faithfulness=0.85/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=0.86/14t, tool_necessity=0.97/24t, tool_selection=0.70/30t, turn_pass=0.74/46t, turn_score=0.90/46t
+[paired] r18k-3 (new)
+[server] fresh MCP server for r18k-3
+[baseline] build r18k-3 — evidence READY, quality 0.8628, 260,972 tokens, p95 4733 ms
+  all scores: call_efficiency=1.00/28t, completeness=0.87/46t, correctness=0.84/46t, fact_recall=0.90/44t, faithfulness=0.89/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=0.96/28t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.78/46t, turn_score=0.93/46t
+  all scores: call_efficiency=1.00/28t, completeness=0.87/46t, correctness=0.84/46t, fact_recall=0.90/44t, faithfulness=0.89/46t, forbidden_avoided=1.00/39t, intent_accuracy=0.89/38t, tool_argument_correctness=1.00/14t, tool_necessity=0.96/28t, tool_selection=0.83/30t, tool_sequence=1.00/2t, turn_pass=0.78/46t, turn_score=0.93/46t
+[paired] done

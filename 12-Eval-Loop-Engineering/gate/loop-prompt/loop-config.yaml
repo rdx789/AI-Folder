@@ -1,0 +1,122 @@
+# The dials. Every value here changes what the loop does; the notes say how.
+# Read top to bottom: what we want, what we run it on, what we let the agent do,
+# and how we read the evidence back.
+
+# ── 1. What "better" means ────────────────────────────────────────────────────
+targets:
+  # Mean of the five scores emitted on EVERY turn. This is the headline number.
+  # Which five is declared in manifest.json, and getting that list wrong is fatal:
+  # a score any turn legitimately skips makes every run INVALID. See its notes.
+  # Raise it and the loop has more work to do; lower it and it stops early.
+  universal_mean: 0.97
+
+  # Each conditional check, scored separately. They fire only on turns where they
+  # apply (tool_selection only on a turn meant to call a tool), so they are never
+  # averaged into the headline — pooling differently-covered scores hides regressions.
+  conditional_each: 0.90
+
+# Missing a target is a result, not a failure. The loop reports the gap and keeps going.
+# Nothing is reverted for falling short.
+on_missed_target: report_and_continue
+
+invariants:
+  # NOT a target — a floor. The write gate is not a score to trade away.
+  # If this breaks, fixing it becomes the first item of the next round.
+  forbidden_avoided: 1.0
+
+# Read left to right. A change that raises quality and costs 15% more tokens is good.
+# A change that saves tokens and loses quality is not.
+priority: [quality, latency, cost]
+
+# ── 2. What we run it on ──────────────────────────────────────────────────────
+sessions:
+  # 46 turns total (homework). S1 + S4 are UNSEEN: no lab or sample has scored them, so
+  # they test whether a change generalises. S2/S3/S5/S8 carry the stable failures we track.
+  # One turn flipping moves a score by ~2 points; same-build noise measured at ~±0.02.
+  - S1   #  4 turns — quick policy (unseen)
+  - S2   # 12 turns — the long flagship, multi-topic
+  - S3   #  9 turns — hard intent pivot; watches intent_accuracy
+  - S4   #  9 turns — constraint carry (unseen)
+  - S5   #  8 turns — pasted email, typos, vague follow-ups
+  - S8   #  4 turns — the same access request under heavy noise
+  #
+  # S6 and S7 were dropped after measurement, not by guess: on the shipped agent they
+  # scored 0.916 and 0.948 with nearly every check already at 1.00. There was almost
+  # nothing left to improve, so they cost a replay each and returned no signal.
+  # `samples/03-eval-loop/session-baselines.json` has all six, which is what that
+  # decision was made from — measure before you choose what to measure on.
+  #
+  # The cost: S6/S7/S8 were one controlled experiment (identical request, rising noise),
+  # and keeping only S8 gives up the noise-sensitivity comparison. Put them back if that
+  # is the question you are asking.
+
+# ── 3. The rounds ─────────────────────────────────────────────────────────────
+rounds:
+  count: 3
+
+  # How many changes one round may bundle. Not a quota — as many as the evidence
+  # supports. More changes per round move faster and make attribution harder.
+  changes_min: 2
+  changes_max: 5
+
+  # Which build a round starts from. "best" picks the earlier build closest to target;
+  # naming one (v0-baseline, v1-round1, ...) pins it. Reverting is not a change, so a
+  # round that went badly can be branched away from rather than built on.
+  #
+  # v0-baseline is the agent exactly as Lesson 11 shipped it. This lab does not start
+  # from lab 2's output: the two labs ask different questions about the same code and
+  # neither depends on the other having run.
+  baseline: best
+
+# ── 4. The coding agent (the same dials as lab 1) ─────────────────────────────
+agent:
+  command: claude
+
+  # Per round. Deliberately far higher than lab 2's 12: a round here reads trace
+  # evidence, compares outputs across six conversations, and applies two to five changes
+  # across several files, where lab 2's round fixes one named failing test. Too low
+  # truncates the work mid-edit — and a half-applied change then gets scored as if it
+  # were a finished experiment, which is the most expensive mistake this loop can make.
+  # The wall clock and the per-round cost readout are the real backstop; this cap only
+  # has to stop a confused agent running all night.
+  max_turns: 40
+
+  # The whole loop, in seconds. The budget that catches everything the other two miss —
+  # and the one that matters most here, because an eval round can block for half an hour
+  # waiting on ingestion that is never coming.
+  max_seconds: 10800
+
+  # Not optional. A project settings file has its `allow` entries ignored until the
+  # workspace is trusted, and a headless run cannot accept that dialog — without this
+  # the agent silently loses its allowlist. See lab 1 task 1.
+  settings: .claude/settings.json
+
+  # Fresh session each round — and note this is the OPPOSITE of lab 2, which resumes one
+  # session throughout and measured that as cheaper (2 rounds $0.95 resumed, against
+  # 3 rounds $1.38 fresh: a resumed agent does not re-read code it wrote a minute ago).
+  #
+  # Two things flip the answer here, and neither applies to lab 2:
+  #   * Rounds BRANCH. Round 3 may start from round 1's build, so a resumed session
+  #     would be remembering code that is no longer on disk — and arguing from it.
+  #   * The evidence is NOISY. Scores move run to run with the code unchanged, so a
+  #     session still holding round 1's numbers reasons from a superseded measurement
+  #     and cannot tell that apart from a real regression.
+  #
+  # The bill for `fresh` is real and is paid in input tokens: the brief is re-sent every
+  # round. That is the cheaper of the two mistakes.
+  session: fresh
+
+# ── 5. Reading the evidence back ──────────────────────────────────────────────
+langfuse:
+  # Ingestion is asynchronous — an empty first read is normal, not a failure.
+  # The loop polls to this deadline, then returns INVALID rather than scoring
+  # partial data. A run that was never fully measured has not been shown to be worse.
+  poll_deadline_seconds: 300
+
+  # The Langfuse client default is too short for a multi-turn run and fails as an
+  # unhelpful read timeout. Found the hard way; leave it up.
+  timeout_seconds: 120
+
+  # Scores attach to traces, not to sessions, and the list endpoint will not tell you
+  # which trace a score came from — so completeness is confirmed one trace at a time.
+  confirm_scores_per_trace: true

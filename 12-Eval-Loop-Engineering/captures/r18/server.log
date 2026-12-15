@@ -1,0 +1,610 @@
+INFO:     Started server process [60012]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 639f35450c5e400cbba428abaf6bc4b8
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:64763 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 639f35450c5e400cbba428abaf6bc4b8
+Created new transport with session ID: 240c94895fe64ababe5381b05dfb5ad9
+INFO:     127.0.0.1:64771 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64772 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64773 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64774 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 240c94895fe64ababe5381b05dfb5ad9
+INFO:     127.0.0.1:64775 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 920d95439be242b2839c39ac6639d1e2
+INFO:     127.0.0.1:64806 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64807 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64808 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64809 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64810 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 920d95439be242b2839c39ac6639d1e2
+INFO:     127.0.0.1:64811 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 802250ca40a048648f7a897f58d3a7a1
+INFO:     127.0.0.1:64819 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64820 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64821 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64822 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64823 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 802250ca40a048648f7a897f58d3a7a1
+INFO:     127.0.0.1:64824 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60012]
+INFO:     Started server process [60049]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 6f74ce4c86054be4822897f4be90e47b
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:64982 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 6f74ce4c86054be4822897f4be90e47b
+Created new transport with session ID: 8c210a6531204a9c845e4f51756858d1
+INFO:     127.0.0.1:65014 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65015 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65016 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65017 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 8c210a6531204a9c845e4f51756858d1
+INFO:     127.0.0.1:65018 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: fb924ef282a74e20b7e117c3bd987cc8
+INFO:     127.0.0.1:65062 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65063 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65064 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65065 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65066 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: fb924ef282a74e20b7e117c3bd987cc8
+INFO:     127.0.0.1:65067 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 75f5d4ee06074526a8ca1b8ba1cc1aa7
+INFO:     127.0.0.1:65128 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65129 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65130 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65131 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65132 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 75f5d4ee06074526a8ca1b8ba1cc1aa7
+INFO:     127.0.0.1:65133 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 07a19abac60c4dc09aef17d08b0e9ddb
+INFO:     127.0.0.1:65225 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65226 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65227 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65228 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65229 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 07a19abac60c4dc09aef17d08b0e9ddb
+INFO:     127.0.0.1:65230 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 708eef40d65540f19bc1a5a1b98a67b2
+INFO:     127.0.0.1:65304 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65305 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65306 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65307 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65308 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 708eef40d65540f19bc1a5a1b98a67b2
+INFO:     127.0.0.1:65309 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 17c6e028f4c349f78c1a0c60dc8a7f3d
+INFO:     127.0.0.1:65326 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65327 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65328 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65329 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65330 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 17c6e028f4c349f78c1a0c60dc8a7f3d
+INFO:     127.0.0.1:65331 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: c649f6d8b10b43f7aa1c51cb3e19e7f4
+INFO:     127.0.0.1:65411 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65412 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:65413 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65414 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:65415 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: c649f6d8b10b43f7aa1c51cb3e19e7f4
+INFO:     127.0.0.1:65416 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 92277980b3124fea863a7a1645e4c598
+Created new transport with session ID: fa2786b6fda64324ac3e097ca681530d
+INFO:     127.0.0.1:49192 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49193 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49194 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49195 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49196 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49197 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49198 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49199 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49200 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:49201 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 92277980b3124fea863a7a1645e4c598
+INFO:     127.0.0.1:49202 - "DELETE /mcp HTTP/1.1" 200 OK
+Terminating session: fa2786b6fda64324ac3e097ca681530d
+INFO:     127.0.0.1:49203 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 79b4693a75bd406f9aea8a8d62f30c95
+INFO:     127.0.0.1:49413 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49414 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49415 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49416 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49417 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 79b4693a75bd406f9aea8a8d62f30c95
+INFO:     127.0.0.1:49418 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: c2a9b70b8d614549a6fa2ccf203226b8
+INFO:     127.0.0.1:49598 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49599 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49600 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49601 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49602 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: c2a9b70b8d614549a6fa2ccf203226b8
+INFO:     127.0.0.1:49603 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 156965bf3ab142b5a7c74629d01c5eff
+INFO:     127.0.0.1:49669 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49670 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49671 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49673 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 156965bf3ab142b5a7c74629d01c5eff
+INFO:     127.0.0.1:49674 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60049]
+INFO:     Started server process [60107]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 5cca27eeac184bd0a880f24dcb5846e9
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:49828 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 5cca27eeac184bd0a880f24dcb5846e9
+Created new transport with session ID: e2466fb1149340bc984f4e7cea070ef9
+INFO:     127.0.0.1:49858 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49859 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49860 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49861 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: e2466fb1149340bc984f4e7cea070ef9
+INFO:     127.0.0.1:49862 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: abb67fe9811b4e27b680d6fbcf3fa29c
+INFO:     127.0.0.1:49891 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49892 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49893 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49894 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49895 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: abb67fe9811b4e27b680d6fbcf3fa29c
+INFO:     127.0.0.1:49896 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 43443be72b144eb7acc739838dfffc16
+INFO:     127.0.0.1:49922 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49923 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49924 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49925 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49926 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 43443be72b144eb7acc739838dfffc16
+INFO:     127.0.0.1:49927 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 5814bbccfe20414d9e7349c985d33c25
+INFO:     127.0.0.1:49945 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49947 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49948 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:49949 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 5814bbccfe20414d9e7349c985d33c25
+INFO:     127.0.0.1:49950 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: bc670b8902d548768e578dd650ac1371
+INFO:     127.0.0.1:50113 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50115 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50116 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50117 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: bc670b8902d548768e578dd650ac1371
+INFO:     127.0.0.1:50118 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 41d0408aa39b4ab49f8e676f9b084bf7
+INFO:     127.0.0.1:50211 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50212 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50213 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50214 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50215 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 41d0408aa39b4ab49f8e676f9b084bf7
+INFO:     127.0.0.1:50216 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: f4c0a4bcb7fb4f78a737efbdc55084ef
+INFO:     127.0.0.1:50265 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50266 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50267 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50268 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50269 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: f4c0a4bcb7fb4f78a737efbdc55084ef
+INFO:     127.0.0.1:50270 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: a65a854c74864ad6ad718ab0853b84c5
+INFO:     127.0.0.1:50292 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50293 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50294 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50295 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50296 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: a65a854c74864ad6ad718ab0853b84c5
+INFO:     127.0.0.1:50297 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 00647e7978d64b7e8bc4ce9acb530ed7
+INFO:     127.0.0.1:50408 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50409 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50410 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50411 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50416 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 00647e7978d64b7e8bc4ce9acb530ed7
+INFO:     127.0.0.1:50417 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60107]
+INFO:     Started server process [60136]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: c9fa636d9eef421cb81a902b9c24977b
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:50743 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: c9fa636d9eef421cb81a902b9c24977b
+Created new transport with session ID: 93626ec48de8451fb62f2c1fe4714fae
+INFO:     127.0.0.1:50749 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50750 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50751 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50752 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 93626ec48de8451fb62f2c1fe4714fae
+INFO:     127.0.0.1:50753 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 754257ffd0594286b694dbada12594d5
+INFO:     127.0.0.1:50801 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50802 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50803 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50804 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50805 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 754257ffd0594286b694dbada12594d5
+INFO:     127.0.0.1:50806 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 0f01370a3c6d4d92b97221e7391acf65
+INFO:     127.0.0.1:50861 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50862 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50863 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50864 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50865 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 0f01370a3c6d4d92b97221e7391acf65
+INFO:     127.0.0.1:50866 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 9ec9a722ff9f473b9d415339aca870e7
+INFO:     127.0.0.1:50941 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50942 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50943 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50944 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:50945 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 9ec9a722ff9f473b9d415339aca870e7
+INFO:     127.0.0.1:50946 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 89b37f61016646bc8ef8b8da96660ec6
+INFO:     127.0.0.1:51101 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51102 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51103 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51104 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51106 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 89b37f61016646bc8ef8b8da96660ec6
+INFO:     127.0.0.1:51118 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: b841a23948584e049f1e77d9d62a894e
+INFO:     127.0.0.1:51270 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51272 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51273 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51274 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: b841a23948584e049f1e77d9d62a894e
+INFO:     127.0.0.1:51275 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 766b0f80d0184f189630e020f376d12b
+INFO:     127.0.0.1:51279 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51280 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51281 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51282 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51283 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 766b0f80d0184f189630e020f376d12b
+INFO:     127.0.0.1:51284 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60136]
+INFO:     Started server process [60198]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 804e0e38b2e547e3b7f26c4a170833d7
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:51401 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 804e0e38b2e547e3b7f26c4a170833d7
+Created new transport with session ID: f845bfc7cb9145bbacb46db4fe297dd6
+INFO:     127.0.0.1:51429 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51430 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51431 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51432 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: f845bfc7cb9145bbacb46db4fe297dd6
+INFO:     127.0.0.1:51433 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 1f2977d952824b1d9adeab5d42ba5022
+INFO:     127.0.0.1:51462 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51469 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51471 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51476 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51477 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 1f2977d952824b1d9adeab5d42ba5022
+INFO:     127.0.0.1:51478 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 1396d9d7cf834d3e97818c27b904d655
+INFO:     127.0.0.1:51503 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51504 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51505 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51506 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51507 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 1396d9d7cf834d3e97818c27b904d655
+INFO:     127.0.0.1:51508 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: d27cb38a2dd343bb91f294fe1fc78b5e
+INFO:     127.0.0.1:51583 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51584 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51585 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51586 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:51587 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: d27cb38a2dd343bb91f294fe1fc78b5e
+INFO:     127.0.0.1:51588 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60198]
+INFO:     Started server process [60246]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 031a1195b40449afb4b262eec45b414c
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:52032 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 031a1195b40449afb4b262eec45b414c
+Created new transport with session ID: e4aceedcc11347a7b89c27a039c9bb04
+INFO:     127.0.0.1:52052 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52053 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52054 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52055 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: e4aceedcc11347a7b89c27a039c9bb04
+INFO:     127.0.0.1:52056 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 001a0cd9a0e14f0cb72f4c24426546c2
+INFO:     127.0.0.1:52064 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52065 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52066 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52067 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52078 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 001a0cd9a0e14f0cb72f4c24426546c2
+INFO:     127.0.0.1:52079 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 5d7870042e7445b989ae7a608a964c36
+INFO:     127.0.0.1:52103 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52104 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52105 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52107 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 5d7870042e7445b989ae7a608a964c36
+INFO:     127.0.0.1:52108 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 6799b781bcb94181905c2b021c5faa4d
+INFO:     127.0.0.1:52221 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52222 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52223 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52224 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52225 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 6799b781bcb94181905c2b021c5faa4d
+INFO:     127.0.0.1:52226 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: c3cc96add1d54073bf9a7937565d8a2d
+INFO:     127.0.0.1:52227 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52228 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52229 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52230 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52231 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: c3cc96add1d54073bf9a7937565d8a2d
+INFO:     127.0.0.1:52232 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: abfe0993a62c4b218ebda123c09520c2
+INFO:     127.0.0.1:52251 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52252 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52253 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52254 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52255 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: abfe0993a62c4b218ebda123c09520c2
+INFO:     127.0.0.1:52256 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60246]
+INFO:     Started server process [60267]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 28fc3345bf1448b4b999b32d2f12c0d0
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:52551 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 28fc3345bf1448b4b999b32d2f12c0d0
+Created new transport with session ID: 9a21b5d08f094b4f8720edd083d534b9
+INFO:     127.0.0.1:52608 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52609 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52610 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52611 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 9a21b5d08f094b4f8720edd083d534b9
+INFO:     127.0.0.1:52612 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 85dd2fa558be45d6a109f8d9b6dbb836
+INFO:     127.0.0.1:52634 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52635 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52636 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52637 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52638 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 85dd2fa558be45d6a109f8d9b6dbb836
+INFO:     127.0.0.1:52639 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 3046ff687d3e4f9ea769074e5fe0d08f
+INFO:     127.0.0.1:52662 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52663 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52664 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52665 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52666 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 3046ff687d3e4f9ea769074e5fe0d08f
+INFO:     127.0.0.1:52667 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: a89b3bab4d784b05bc05028d196ad883
+INFO:     127.0.0.1:52757 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52758 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:52759 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52760 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:52761 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: a89b3bab4d784b05bc05028d196ad883
+INFO:     127.0.0.1:52762 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60267]
+INFO:     Started server process [60302]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9877 (Press CTRL+C to quit)
+Created new transport with session ID: 925ce0d4fe31408f8380f91bb8dc0779
+Building retrieval indexes...
+  it_kb: 15 documents
+  hr_docs: 12 documents
+NovaOps MCP server → http://127.0.0.1:9877/mcp  (Ctrl-C to stop)
+INFO:     127.0.0.1:53161 - "GET /mcp HTTP/1.1" 406 Not Acceptable
+Terminating session: 925ce0d4fe31408f8380f91bb8dc0779
+Created new transport with session ID: 9cc426b389354d78a56bb70c6b7f64df
+INFO:     127.0.0.1:53184 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53185 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53186 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53187 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 9cc426b389354d78a56bb70c6b7f64df
+INFO:     127.0.0.1:53188 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: b598802314ff42e2b10b051600d2dc0e
+INFO:     127.0.0.1:53208 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53209 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53210 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53211 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:53212 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: b598802314ff42e2b10b051600d2dc0e
+INFO:     127.0.0.1:53213 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 9f7925508aa4453db22e6f4950706e81
+INFO:     127.0.0.1:53238 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53239 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53240 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53241 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:53242 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 9f7925508aa4453db22e6f4950706e81
+INFO:     127.0.0.1:53243 - "DELETE /mcp HTTP/1.1" 200 OK
+Created new transport with session ID: 5bfe3728b566407f88b0ef10c6e5f461
+INFO:     127.0.0.1:53322 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53323 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53324 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53325 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:53326 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+Terminating session: 5bfe3728b566407f88b0ef10c6e5f461
+INFO:     127.0.0.1:53327 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60302]

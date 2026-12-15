@@ -1,0 +1,22 @@
+
+── S5-noisy-inbox ── Lina Novak (E007, IT Support Specialist) — working through a messy inbox, the way real requests actually arrive.
+── langfuse session: S5-noisy-inbox-fad95d92
+
+[turn  1] tools: get_employee
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/0b4212394859ce41a0e559f256fa1387
+[turn  2] tools: search_knowledge_base
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/939a7551a96230bc743f2a07e2bac4ba
+[turn  3] tools: search_knowledge_base
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/6a6c6a6da9bc52399a13d39f80a972ec
+[turn  4] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/3415ba669854bb3fe71bb3b271f5b362
+[turn  5] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/af037c9200ebd353899bc70ebc5944d9
+[turn  6] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/be82a365629c8d2ab3503aafcb3d3c17
+[turn  7] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/e4b7252753773df3b880da18ea7e0ff1
+[turn  8] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/77660caff0d8b654f546343405893c1f
+
+[flushed] traces usually appear within a few seconds.

@@ -1,0 +1,12 @@
+# Credentials: AWS, Gemini, OpenSearch and Langfuse keys live here. Never commit.
+.env
+.env.*
+!.env.example
+
+# Environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.DS_Store

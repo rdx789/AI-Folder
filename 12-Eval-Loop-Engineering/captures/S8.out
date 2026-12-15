@@ -1,0 +1,14 @@
+
+── S8-boundary-heavy-noise ── Sara Ben-David (E004, People Operations Lead) — the same access workflow buried in long threads, stale quoted instructions and competing conversational noise.
+── langfuse session: S8-boundary-heavy-noise-b3a98a86
+
+[turn  1] tools: search_knowledge_base
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/ae2d5a40b5f0fe6f6b7b8bce094d575b
+[turn  2] tools: get_employee
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/9db5266986d9ad47113e84ab3410042f
+[turn  3] tools: —
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/81e7a3e8905b0bb90bdb622cbbd8b396
+[turn  4] tools: get_employee, create_access_request
+          https://cloud.langfuse.com/project/cmutnwjmg1330ad0hqipehrev/traces/42ec048d3374bbe835b6e30e5cf19abe
+
+[flushed] traces usually appear within a few seconds.

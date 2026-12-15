@@ -1,0 +1,27 @@
+{
+  "finished_at": "2026-12-15T00:40:38.609886+00:00",
+  "budgets": {
+    "max_iterations": 0,
+    "max_turns": 40,
+    "max_seconds": 10800
+  },
+  "targets": {
+    "universal_mean": 0.97,
+    "conditional_each": 0.9,
+    "floors": {
+      "forbidden_avoided": 1.0
+    }
+  },
+  "final_quality": 0.8728,
+  "final_distance": 0.1955,
+  "final_short": {
+    "universal_mean": 0.0972,
+    "intent_accuracy": 0.0316,
+    "tool_selection": 0.0667
+  },
+  "total_agent_cost_usd": 0,
+  "total_review_cost_usd": 0,
+  "total_eval_cost_usd": 0,
+  "total_agent_turns": 0,
+  "rounds": []
+}
