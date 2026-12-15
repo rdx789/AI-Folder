@@ -26,3 +26,4 @@ python per_turn.py <label>
 ```
 Same-build noise is about ±0.02, so compare per turn and in pairs, not by one mean.
 Runs up to 9 Dec are in the Langfuse project `novaops`; 14 Dec and later in `novaops-12`.
+Those Langfuse projects are private. Every number in `HOMEWORK.md` can be re-derived from `measure.log` and `plan_log.jsonl` in this folder, without Langfuse access.
